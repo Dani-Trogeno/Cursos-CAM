@@ -1,6 +1,6 @@
 # Cursos MOC de la Comunidad de Madrid
 
-Actualizado: 2026-12-04T18:48:42+01:00 · 8 cursos MOC con inscripción abierta o próxima.
+Actualizado: 2026-12-05T18:50:41+01:00 · 7 cursos MOC con inscripción abierta o próxima.
 
 Solo se incluyen MOC que se superan viendo vídeos/recursos y haciendo cuestionarios (✅ confirmado en la ficha · ⚠️ revisar la ficha).
 
@@ -8,7 +8,6 @@ Fuente: <https://innovacionyformacion.educa.madrid.org/actividades-formativas>
 
 | Curso | Encaja | Inscripción | Plazo de inscripción | Duración | Área |
 |---|---|---|---|---|---|
-| ✅ [Riesgos y emergencias de protección civil en centros educativos](https://innovacionyformacion.educa.madrid.org/actividades/riesgos-emergencias-proteccion-civil-centros-educativos) | 🟢 Sí | abierto | 12/11/2026 – 04/12/2026 | 11/12/2026 – 22/01/2027 | Dirección y Gestión de Centros Educativos / Aspectos Generales |
 | ✅ [MOC PROTECCIÓN Y BIENESTAR INFANTIL Y ADOLESCENTE EN LOS CENTROS EDUCATIVOS. NIVEL INICIAL](https://innovacionyformacion.educa.madrid.org/actividades/moc-proteccion-bienestar-infantil-adolescente-centros-educativos-nivel-inicial) | 🟢 Sí | abierto | 01/12/2026 – 11/01/2027 | 18/01/2027 – 18/02/2027 | Orientación Educativa y Psicopedagógica / Bienestar emocional |
 | ✅ [MOC RECURSOS PRÁCTICOS PARA LA ESTIMULACIÓN DEL LENGUAJE EN EDUCACIÓN INFANTIL (A_0038)](https://innovacionyformacion.educa.madrid.org/actividades/moc-recursos-practicos-estimulacion-lenguaje-educacion-infantil-a0038) | 🟡 Posible | abierto | 01/12/2026 – 08/02/2027 | 16/02/2027 – 18/03/2027 | Áreas Curriculares Educación Infantil / Comunicación y Representación de la Realidad |
 | ✅ [MOC SOSTENIBILIDAD E INTERNACIONALIZACIÓN](https://innovacionyformacion.educa.madrid.org/actividades/moc-sostenibilidad-internacionalizacion) | 🟢 Sí | próximo | 14/12/2026 – 28/01/2027 | 08/02/2027 – 22/04/2027 | Programas Europeos / ERASMUS+ |
