@@ -22,7 +22,7 @@
     "encaja": "no",
     "visto_por_primera_vez": "2026-11-26T15:08:21+01:00",
     "avisos": [],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-guia-promocion-bienestar-emocional-materiales-accion-tutorial-0": {
@@ -46,7 +46,7 @@
     "avisos": [
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-marco-normativo-gestion-administrativa-a0053": {
@@ -72,7 +72,7 @@
     "avisos": [
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-mentores-funcionarios-practicas-cuerpo-maestros-curso-26-27-2o-ed-a0043": {
@@ -121,7 +121,7 @@
     "encaja": "sí",
     "visto_por_primera_vez": "2026-11-26T15:08:21+01:00",
     "avisos": [],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-prevencion-riesgos-laborales-0": {
@@ -145,7 +145,7 @@
     "avisos": [
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-prevencion-riesgos-laborales-equipos-directivos": {
@@ -173,7 +173,7 @@
     "avisos": [
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-proteccion-bienestar-infantil-adolescente-centros-educativos-nivel-inicial": {
@@ -209,7 +209,7 @@
       "nuevo",
       "pronto"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-recursos-practicos-estimulacion-lenguaje-educacion-infantil-a0038": {
@@ -247,7 +247,7 @@
       "nuevo",
       "pronto"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-sostenibilidad-internacionalizacion": {
@@ -271,8 +271,12 @@
     "avisos": [
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
-    "en_listado": true
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
+    "en_listado": true,
+    "propuesta": {
+      "fecha": "2026-12-07T23:38:07+01:00",
+      "token": "81a980d0"
+    }
   },
   "https://innovacionyformacion.educa.madrid.org/actividades/moc-un-mundo-circular-economia-circular-futuro-curso-avanzado-a0096": {
     "url": "https://innovacionyformacion.educa.madrid.org/actividades/moc-un-mundo-circular-economia-circular-futuro-curso-avanzado-a0096",
@@ -351,7 +355,7 @@
       "cierre",
       "nuevo"
     ],
-    "ultima_vez_visto": "2026-12-06T18:43:59+01:00",
+    "ultima_vez_visto": "2026-12-07T23:38:07+01:00",
     "en_listado": true
   }
 }
