@@ -1,6 +1,6 @@
 # Cursos MOC de la Comunidad de Madrid
 
-Actualizado: 2026-12-16T20:22:21+01:00 · 8 cursos MOC con inscripción abierta o próxima.
+Actualizado: 2026-12-17T16:41:29+01:00 · 8 cursos MOC con inscripción abierta o próxima.
 
 Solo se incluyen MOC que se superan viendo vídeos/recursos y haciendo cuestionarios (✅ confirmado en la ficha · ⚠️ revisar la ficha).
 
